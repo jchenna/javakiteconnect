@@ -10,6 +10,33 @@ Kite Connect is a set of REST-like APIs that expose many capabilities required t
 - [Kite Connect HTTP API documentation](https://kite.trade/docs/connect/v3/)
 - [Java library documentation](https://kite.trade/docs/javakiteconnect/)
 
+## Building from Source
+
+### Prerequisites
+- Java Development Kit (JDK) 8 or higher
+- Apache Maven 3.x
+
+### Compilation
+
+To compile the project:
+```bash
+mvn clean compile
+```
+
+To build the JAR file:
+```bash
+mvn clean package -Dgpg.skip=true
+```
+
+The compiled JAR will be available in the `target/` directory as `kiteconnect-3.5.1.jar`.
+
+To install the JAR to your local Maven repository:
+```bash
+mvn clean install -Dgpg.skip=true
+```
+
+**Note:** The `-Dgpg.skip=true` flag skips GPG signing, which is only required for publishing to Maven Central.
+
 ## Usage
 - [Download Kite Connect 3 jar file](https://github.com/zerodhatech/javakiteconnect/tree/master/dist) and include it in your build path.
 

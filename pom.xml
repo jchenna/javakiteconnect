@@ -97,6 +97,8 @@
                     </execution>
                 </executions>
             </plugin>
+            <!-- Plugin commented out as it's only needed for publishing to Maven Central -->
+            <!--
             <plugin>
                 <groupId>org.sonatype.central</groupId>
                 <artifactId>central-publishing-maven-plugin</artifactId>
@@ -108,6 +110,7 @@
                     <waitUntil>published</waitUntil>
                 </configuration>
             </plugin>
+            -->
         </plugins>
     </build>
 
